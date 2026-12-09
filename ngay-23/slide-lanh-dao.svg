@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="navyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#13294b"/>
+      <stop offset="100%" stop-color="#1f4478"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect width="1600" height="900" fill="#f3f6fa"/>
+
+  <!-- Top header meta bar -->
+  <rect x="0" y="0" width="1600" height="58" fill="#0f213d"/>
+  <text x="48" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">LỘ TRÌNH SẢN PHẨM AI · SỔ HỌP (12 THÁNG)</text>
+  <text x="1552" y="36" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#cbd5e1">Nguyễn Văn Quốc · 2A202603864 · Lớp 2A · Lab Ngày 23</text>
+
+  <!-- O 1: KET LUAN (Top apex - Minto Pyramid) -->
+  <rect x="48" y="76" width="1504" height="168" rx="14" fill="url(#navyGrad)" filter="url(#cardShadow)"/>
+  <rect x="72" y="96" width="184" height="30" rx="15" fill="#2f8f5b"/>
+  <text x="164" y="116" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">1 · KẾT LUẬN TRƯỚC</text>
+
+  <text x="72" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#ffffff">
+    Thử nghiệm Sổ họp (Mức 0 → 1) với 15 nhóm dự án để đạt ≥ 70% thành viên xác nhận đúng việc
+  </text>
+  <text x="72" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#93c5fd">
+    trong 24 giờ và tỷ lệ sửa &lt; 15%; Ngày 90 quyết định mở rộng Mức 2 (biên 69%) hay dừng.
+  </text>
+
+  <!-- KPI badges inside O 1 -->
+  <rect x="72" y="210" width="235" height="24" rx="6" fill="#ffffff" fill-opacity="0.14"/>
+  <text x="189" y="226" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Giao bản thử Mức 0: Ngày 60</text>
+  <rect x="320" y="210" width="245" height="24" rx="6" fill="#ffffff" fill-opacity="0.14"/>
+  <text x="442" y="226" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Quyết định Mức 2: Ngày 90</text>
+  <rect x="578" y="210" width="295" height="24" rx="6" fill="#ffffff" fill-opacity="0.14"/>
+  <text x="725" y="226" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Mức lỗ tối đa: 1,8 triệu đ / 3 tháng</text>
+
+  <!-- 2x2 Grid for O 2, O 3, O 4, O 5 -->
+  <!-- O 2: BA VIEC CHINH (Top-Left) -->
+  <rect x="48" y="264" width="738" height="266" rx="14" fill="#ffffff" stroke="#dbe3ee" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <rect x="48" y="264" width="738" height="8" rx="4" fill="#2e548a"/>
+  <text x="74" y="306" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#13294b">2 · BA VIỆC CHÍNH (BÂY GIỜ / TIẾP THEO / SAU NÀY)</text>
+
+  <!-- Horizon 1 -->
+  <rect x="74" y="326" width="166" height="30" rx="6" fill="#dbeafe"/>
+  <text x="157" y="346" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#1e40af">BÂY GIỜ · 0–3 THÁNG</text>
+  <text x="254" y="343" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#1e293b">Bộ đề 200 ca, nhãn AI Điều 11, thẻ 3 trạng thái</text>
+  <text x="254" y="365" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#2e548a">(Mức 0 → 1 · cam kết giao ngày 60)</text>
+
+  <line x1="74" y1="382" x2="760" y2="382" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Horizon 2 -->
+  <rect x="74" y="396" width="166" height="30" rx="6" fill="#dcfce7"/>
+  <text x="157" y="416" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#166534">TIẾP THEO · 3–6 THÁNG</text>
+  <text x="254" y="413" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#1e293b">Luồng lai B+C cảnh báo trùng phạm vi &amp; xác nhận 1 chạm</text>
+  <text x="254" y="435" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#2f8f5b">(Mức 2 · biên 69% · ngày ra quyết định: ngày 90)</text>
+
+  <line x1="74" y1="452" x2="760" y2="452" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Horizon 3 -->
+  <rect x="74" y="466" width="166" height="30" rx="6" fill="#f1f5f9"/>
+  <text x="157" y="486" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#475569">SAU NÀY · 6–12 THÁNG</text>
+  <text x="254" y="483" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#1e293b">Đồng bộ lịch &amp; bảng việc nhóm (Calendar, Notion, Trello)</text>
+  <text x="254" y="505" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#64748b">(Chỉ mở khi Mức 2 đạt chuẩn · không hứa ngày giao)</text>
+
+  <!-- O 3: CAN GI (Top-Right) -->
+  <rect x="814" y="264" width="738" height="266" rx="14" fill="#ffffff" stroke="#dbe3ee" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <rect x="814" y="264" width="738" height="8" rx="4" fill="#2f8f5b"/>
+  <text x="840" y="306" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#13294b">3 · CẦN GÌ ĐỂ CHẠY THỬ 3 THÁNG</text>
+
+  <!-- 4 bullet rows -->
+  <circle cx="852" cy="346" r="5" fill="#2f8f5b"/>
+  <text x="870" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#1e293b"><tspan font-weight="700">Nhân sự cốt lõi:</tspan> 1 quản lý sản phẩm, 1 kỹ sư AI.</text>
+
+  <circle cx="852" cy="392" r="5" fill="#2f8f5b"/>
+  <text x="870" y="398" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#1e293b"><tspan font-weight="700">Giờ chuyên gia:</tspan> 2 người chấm chéo bộ đề 200 ca (20 giờ).</text>
+
+  <circle cx="852" cy="438" r="5" fill="#2f8f5b"/>
+  <text x="870" y="444" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#1e293b"><tspan font-weight="700">Dữ liệu thật:</tspan> 15 nhóm dự án tình nguyện họp thật có đồng ý ghi âm.</text>
+
+  <circle cx="852" cy="480" r="5" fill="#2f8f5b"/>
+  <text x="870" y="486" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#1e293b"><tspan font-weight="700">Ngân sách tối đa:</tspan> 600.000 đ/tháng cho mô hình và hạ tầng</text>
+  <text x="870" y="510" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#166534">(trần lỗ tối đa 1,8 triệu đ cho toàn bộ 3 tháng thử nghiệm).</text>
+
+  <!-- O 4: RUI RO LON NHAT (Bottom-Left) -->
+  <rect x="48" y="550" width="738" height="248" rx="14" fill="#ffffff" stroke="#dbe3ee" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <rect x="48" y="550" width="738" height="8" rx="4" fill="#d97706"/>
+  <text x="74" y="592" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#13294b">4 · RỦI RO LỚN NHẤT &amp; CÁCH KIỂM CHỨNG SỚM</text>
+
+  <rect x="74" y="610" width="686" height="68" rx="8" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="92" y="638" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#92400e">Rủi ro từ bằng chứng thử nghiệm Day 19 (3/3 phiên):</text>
+  <text x="92" y="663" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#78350f">Người dùng quay lại NotebookLM hoặc bấm duyệt máy móc, bỏ qua kiểm tra nguồn.</text>
+
+  <circle cx="86" cy="710" r="5" fill="#d97706"/>
+  <text x="104" y="716" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#1e293b">Đo tỷ lệ mở nguồn ở mục cảnh báo đạt <tspan font-weight="700">≥ 80%</tspan> và cài <tspan font-weight="700">5% ca sai chủ đích</tspan>.</text>
+
+  <circle cx="86" cy="748" r="5" fill="#d97706"/>
+  <text x="104" y="754" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#1e293b">Rà soát sớm tỷ lệ xác nhận vào <tspan font-weight="700">Ngày 30 &amp; Ngày 60</tspan> trước mốc dừng Ngày 90.</text>
+
+  <circle cx="86" cy="778" r="5" fill="#dc2626"/>
+  <text x="104" y="784" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#b91c1c">Điều kiện dừng Ngày 90: sửa &gt; 25%, xác nhận &lt; 40%, hoặc ≥ 50% bỏ về NotebookLM.</text>
+
+  <!-- O 5: KHI NAO XEM LAI (Bottom-Right) -->
+  <rect x="814" y="550" width="738" height="248" rx="14" fill="#ffffff" stroke="#dbe3ee" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <rect x="814" y="550" width="738" height="8" rx="4" fill="#4f46e5"/>
+  <text x="840" y="592" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#13294b">5 · KHI NÀO XEM LẠI (THEO LỊCH &amp; THEO SỰ KIỆN)</text>
+
+  <!-- Schedule boxes -->
+  <rect x="840" y="610" width="218" height="80" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="856" y="636" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#3730a3">NGÀY 30</text>
+  <text x="856" y="658" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1e293b">Bộ đề 200 ca (khớp ≥ 90%)</text>
+  <text x="856" y="678" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1e293b">&amp; tỷ lệ nhóm dùng thật</text>
+
+  <rect x="1074" y="610" width="218" height="80" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="1090" y="636" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#3730a3">NGÀY 60</text>
+  <text x="1090" y="658" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1e293b">Tỷ lệ sửa (&lt; 20%), mở nguồn</text>
+  <text x="1090" y="678" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1e293b">&amp; báo trước nếu lệch cổng</text>
+
+  <rect x="1308" y="610" width="218" height="80" rx="8" fill="#dbeafe" stroke="#93c5fd"/>
+  <text x="1324" y="636" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e40af">NGÀY 90 (CHỐT)</text>
+  <text x="1324" y="658" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1e293b">Đi tiếp Mức 1–2, sửa cục bộ</text>
+  <text x="1324" y="678" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1e293b">hay dừng &amp; đổi hướng</text>
+
+  <text x="840" y="724" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155">Kích hoạt rà soát đột xuất theo sự kiện:</text>
+  <text x="840" y="750" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1e293b">• Có mô hình mới hoặc mô hình đang dùng bị báo ngừng (chạy lại bộ đề 5 bước).</text>
+  <text x="840" y="776" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1e293b">• Giá đổi &gt; 20% · Đối thủ lớn ra tính năng tương tự · Quy định AI mới có hiệu lực.</text>
+
+  <!-- Bottom unit-economics bar -->
+  <rect x="48" y="818" width="1504" height="62" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="72" y="854" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#13294b">KINH TẾ THEO MỨC (ƯỚC LƯỢNG · 12.000 đ/HỌP):</text>
+  <text x="455" y="854" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#64748b">Mức 0 (100%): 10.500 đ · Biên 13%</text>
+  <text x="740" y="854" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">→ Mức 1 (40%): 5.700 đ · Biên 53%</text>
+  <text x="1030" y="854" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#166534">→ Mức 2 (15%): 3.700 đ · Biên 69% ✓</text>
+  <text x="1340" y="854" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#2e548a">→ Mức 3 (5%): Biên 76%</text>
+</svg>

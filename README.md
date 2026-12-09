@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Nguyễn Văn Quốc
+- Mã học viên: 2A202603864
+- Lớp: 2A (AI20K K5 · Track 1)
+- Sản phẩm AI: Sổ họp — trợ lý AI tự trích xuất thẻ việc cá nhân sau họp online, cảnh báo trùng phạm vi hoặc chưa rõ người nhận kèm trích dẫn căn cứ giúp nhóm dự án 3–8 người chốt đúng việc, đúng hạn trước khi bắt tay làm.
 
 | Nhiệm vụ | File |
 |---|---|
